@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+xgboost
+Pillow
+torch
+torchvision
+seaborn
+nbformat
