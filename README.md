@@ -14,7 +14,21 @@ The project contains two classification approaches:
 2. **Deep Learning:** ResNet50 transfer learning using PyTorch.
 
 > **Educational project only.** The models are not clinically validated and must not be used to make medical decisions.
+## Visual Results
 
+### Image Preprocessing Pipeline
+
+The following figure illustrates the main preprocessing stages, from the original MRI image to the final cropped and resized image.
+
+![MRI preprocessing pipeline](figures/pipeline_stages.png)
+
+### Training and Test Image Comparison
+
+The following example illustrates a visually matching MRI image appearing in the training and test splits, highlighting the importance of duplicate-image checks to avoid data leakage.
+
+![Training and test matching image example](figures/leak_pair.png)
+
+---
 ---
 
 ## 1. Dataset
